@@ -63,6 +63,21 @@ My learning functions:
 5. jsonencoded
 
 
+
+Main.tf Resources
+
+1. terraform data
+2. random_id
+3. check block
+
+
+
+
+
+
+
+
+
 ---
 
 ## 🚀 Quick Start
