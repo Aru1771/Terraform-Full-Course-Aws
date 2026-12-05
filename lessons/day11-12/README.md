@@ -52,6 +52,17 @@ reverse(["a", "b", "c"])
 | 11 | Timestamp Management | `timestamp`, `formatdate` | ⭐⭐ | S3 Bucket |
 | 12 | File Content Handling | `file`, `jsondecode` | ⭐⭐⭐ | Secrets Manager |
 
+
+
+My learning functions:
+
+1. alltrue Function  - syntax: alltrue(list)
+2. fileset()
+3. file()
+4. csvdecoded
+5. jsonencoded
+
+
 ---
 
 ## 🚀 Quick Start
