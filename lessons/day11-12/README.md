@@ -61,6 +61,7 @@ My learning functions:
 3. file()
 4. csvdecoded
 5. jsonencoded
+6. flatten(list) 
 
 
 
