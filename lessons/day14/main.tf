@@ -77,17 +77,17 @@ resource "aws_s3_object" "website_files" {
 resource "aws_cloudfront_distribution" "s3_distribution" {
   origin {
     domain_name              = aws_s3_bucket.website.bucket_regional_domain_name
-    origin_id                = "S3-${aws_s3_bucket.website.id}"
+    origin_id                = "S3-${aws_s3_bucket.website.id}"                          #Where does CloudFront get website files?
     origin_access_control_id = aws_cloudfront_origin_access_control.oac.id
   }
 
   enabled             = true
-  is_ipv6_enabled     = true
+  is_ipv6_enabled     = true                # Distribution settings
   default_root_object = "index.html"
 
   default_cache_behavior {
     allowed_methods  = ["GET", "HEAD"]
-    cached_methods   = ["GET", "HEAD"]
+    cached_methods   = ["GET", "HEAD"]                    #Default cache behavior
     target_origin_id = "S3-${aws_s3_bucket.website.id}"
 
     forwarded_values {
@@ -99,19 +99,19 @@ resource "aws_cloudfront_distribution" "s3_distribution" {
 
     viewer_protocol_policy = "redirect-to-https"
     min_ttl                = 0
-    default_ttl            = 3600
+    default_ttl            = 3600                          #Cache TTL settings
     max_ttl                = 86400
   }
 
-  price_class = "PriceClass_100"
+  price_class = "PriceClass_100"                      #Price class
 
   restrictions {
-    geo_restriction {
-      restriction_type = "none"
+    geo_restriction {                                #This means there are no country-based restrictions. Users from all countries can access the website.
+      restriction_type = "none"                             
     }
   }
 
   viewer_certificate {
-    cloudfront_default_certificate = true
+    cloudfront_default_certificate = true                           #This uses the default CloudFront SSL/TLS certificate.
   }
 }
