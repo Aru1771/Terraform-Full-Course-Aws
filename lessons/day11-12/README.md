@@ -56,12 +56,15 @@ reverse(["a", "b", "c"])
 
 My learning functions:
 
-1. alltrue Function  - syntax: alltrue(list)
+1. alltrue(list)  - 
 2. fileset()
 3. file()
 4. csvdecoded
 5. jsonencoded
-6. flatten(list) 
+6. flatten(list): combines the nested lists.
+7. distinct(list): removes duplicate ports.
+8. zipmap(keyslist, valueslist): use to combine two seperate lists into a single map.Both lists should have matching lengths.Keys should be unique. Duplicate keys can cause an error.
+9. 
 
 
 
