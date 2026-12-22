@@ -64,7 +64,9 @@ My learning functions:
 6. flatten(list): combines the nested lists.
 7. distinct(list): removes duplicate ports.
 8. zipmap(keyslist, valueslist): use to combine two seperate lists into a single map.Both lists should have matching lengths.Keys should be unique. Duplicate keys can cause an error.
-9. 
+9. try(expression1, expression2, ...): Return the first expression that doesn't produce an error.
+10. can(): Check whether an expression can be evaluated without an error. It returns true or false.
+11. 
 
 
 
