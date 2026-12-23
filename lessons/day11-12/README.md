@@ -66,8 +66,8 @@ My learning functions:
 8. zipmap(keyslist, valueslist): use to combine two seperate lists into a single map.Both lists should have matching lengths.Keys should be unique. Duplicate keys can cause an error.
 9. try(expression1, expression2, ...): Return the first expression that doesn't produce an error.
 10. can(): Check whether an expression can be evaluated without an error. It returns true or false.
-11. 
-
+11. lookup(map, key, default): lookup() retrieves a value from a map using a key. If the key doesn't exist, it returns a default value.
+12. 
 
 
 Main.tf Resources
